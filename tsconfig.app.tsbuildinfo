@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/algorithm/aco.ts","./src/algorithm/utils.ts","./src/components/canvasgraph.tsx","./src/components/controlpanel.tsx","./src/components/convergencechart.tsx","./src/components/statspanel.tsx","./src/data/defaultscenario.ts","./src/types/index.ts"],"version":"5.6.3"}
